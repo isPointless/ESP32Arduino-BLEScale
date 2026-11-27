@@ -1,0 +1,36 @@
+{
+  "name": "ESP32-BLEScale",
+  "version": "2.0.0",
+  "description": "Connect an ESP32 to BLE coffee scales (Acaia, Bookoo, Felicita, Decent, Skale, Timemore, Varia and many more): weight, tare, timer, battery. Automatic scan/detect/reconnect, thread-safe API.",
+  "keywords": "ble, scale, coffee, espresso, acaia, bookoo, felicita, decent, skale, timemore, nimble",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/isPointless/ESP32Arduino-BLEScale.git"
+  },
+  "authors": [
+    {
+      "name": "isPointless",
+      "url": "https://github.com/isPointless",
+      "maintainer": true
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": [
+    {
+      "owner": "h2zero",
+      "name": "NimBLE-Arduino",
+      "version": "^2.5.0"
+    }
+  ],
+  "build": {
+    "srcDir": "src",
+    "includeDir": "src"
+  },
+  "export": {
+    "exclude": [
+      "examples/PlatformIO/.pio"
+    ]
+  }
+}
